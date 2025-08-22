@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unique Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+      background: #f9fafc;
+      color: #333;
+    }
+
+   
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      padding: 15px 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffe082;
+    }
+
+   
+    .hero {
+      height: 120vh;
+      background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      color: #222;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #444;
+      max-width: 700px;
+    }
+
+    .hero svg {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #6a11cb;
+      color: #fff;
+      border: none;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #2575fc;
+    }
+
+    
+    #about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      padding: 60px 10%;
+      background: #fff;
+    }
+
+    #about img {
+      flex: 1;
+      max-width: 350px;
+      border-radius: 15px;
+    }
+
+    #about .about-text {
+      flex: 2;
+      padding: 20px;
+    }
+
+    #about h2 {
+      color: #6a11cb;
+      margin-bottom: 10px;
+    }
+
+   
+    #skills {
+      background: #f0f4ff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    #skills h2 {
+      color: #2575fc;
+      margin-bottom: 30px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .skill-box {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      font-weight: bold;
+      color: #444;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .skill-box:hover {
+      transform: translateY(-8px) scale(1.05);
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: #fff;
+      box-shadow: 0 10px 20px rgba(37,117,252,0.3);
+    }
+
+    #projects {
+      padding: 60px 10%;
+    }
+
+    #projects h2 {
+      text-align: center;
+      color: #6a11cb;
+      margin-bottom: 30px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(106,17,203,0.15);
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+      color: #2575fc;
+    }
+
+    
+    #contact {
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    #contact a {
+      color: #ffe082;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <div class="hero" id="home">
+    <h1>Hello, I'm Davala Dilleswari</h1>
+     <button class="btn">Explore My Work</button>
+    <p>I design and build modern, responsive websites that focus on user experience and creativity.</p>
+     <p>Aspiring Web Developer | Creative Designer | Tech Enthusiast</p>
+   
+    <svg viewBox="20 0 1440 320"><path fill="#fff" fill-opacity="1" d="M0,288L48,272C96,256,192,224,288,186.7C384,149,480,107,576,128C672,149,768,235,864,245.3C960,256,1056,192,1152,154.7C1248,117,1344,107,1392,101.3L1440,96L1440,0L0,0Z"></path></svg>
+  </div>
+
+
+  <section id="about">
+    <img src='image.jpg' alt="Profile Picture">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>Hello! I am a creative web developer with a passion for crafting modern websites. I enjoy blending design and technology to deliver unique digital experiences. My journey in coding started with curiosity and has grown into a career goal of becoming a full-stack developer.</p>
+    </div>
+  </section>
+
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-box">HTML</div>
+      <div class="skill-box">CSS</div>
+      <div class="skill-box">JavaScript</div>
+      <div class="skill-box">SQL</div>
+      <div class="skill-box">C++</div>
+      <div class="skill-box">DSA</div>
+      <div class="skill-box">Python</div>
+      <div class="skill-box">Operating Systems</div>
+      <div class="skill-box">Data Analysis</div>
+      <div class="skill-box">Data Mining</div>
+    </div>
+  </section>
+
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A modern responsive portfolio with animations and smooth scrolling.</p>
+      </div>
+      <div class="project-card">
+        <h3>To-Do App</h3>
+        <p>A task management app that helps keep track of daily activities.</p>
+      </div>
+      <div class="project-card">
+        <h3>Landing Page</h3>
+        <p>A product-focused landing page with call-to-action sections.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:dilli@gmail.com">dilli@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/dilli8642" target="_blank">github.com/dilli8642</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/dillidavala" target="_blank">linkedin.com/in/dillidavala</a></p>
+  </section>
+
+
+  <footer>
+    <p>&copy; All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
